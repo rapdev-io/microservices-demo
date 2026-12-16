@@ -58,7 +58,7 @@ RUN if [ "$TARGETARCH" = "amd64" ]; then \
     && dotnet publish cartservice.csproj -c Release -r $RID --no-self-contained -o /out
 
 # Building final image used in running container
-FROM mcr.microsoft.com/dotnet/aspnet:7.0@sha256:442e00363ed50e17c5104305b658d5d41cf857bbd9d81e9829bc70754169d995 AS final
+FROM mcr.microsoft.com/dotnet/aspnet:7.0-bookworm-slim AS final
 
 ARG BUILDOS
 ARG BUILDARCH

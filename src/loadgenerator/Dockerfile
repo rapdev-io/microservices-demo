@@ -37,7 +37,7 @@
 
 
 # FROM --platform=$BUILDPLATFORM python:3.9.15-slim as base
-FROM --platform=linux/amd64 python:3.9.15-slim as base
+FROM --platform=linux/amd64 python:3.10-slim-bookworm as base
 
 FROM base as builder
 
